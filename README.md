@@ -7,6 +7,11 @@ FHEVM Age Verifier is a privacy-preserving decentralized application (dApp) buil
 
 This project was developed as part of the Zama Developer Program Builder Track, showcasing FHEVM's potential for secure, scalable privacy in DeFi, social apps, and compliance tools (e.g., KYC without data leaks). It's deployed on Sepolia testnet for demonstration.
 
+### Key Contract Code
+```solidity
+ebool isOldEnough = FHE.ge(age, MINIMUM_AGE);  // Encrypted comparison
+“Deployed on Sepolia: 0x3C6b15ffB4fd1d35DdB9E2f6fa00e42072C3C2F1”。
+
 ### Key Privacy Benefits
 - **Zero-Knowledge Verification**: The contract never sees the actual age – computations happen on ciphertext.
 - **Homomorphic Comparison**: Uses `euint32` and `ebool` for encrypted arithmetic and logic.
@@ -318,4 +323,5 @@ FHEVM 允许在加密数据上进行计算，而无需解密，使用同态加�
 ## 许可证
 
 MIT 许可证 – 查看 [LICENSE](LICENSE) 文件。
+
 
