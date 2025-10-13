@@ -5,6 +5,8 @@
 ## Demo Video
 [Watch Demo]https://youtu.be/KlY1IxDdJPM
 
+test:https://68ec79e803cfd90008c85ec0--fhevm-age-dapp.netlify.app/
+
 ## Description
 
 FHEVM Age Verifier is a privacy-preserving decentralized application (dApp) built using Zama's Fully Homomorphic Encryption Virtual Machine (FHEVM). This dApp demonstrates a real-world use case for confidential computing on the blockchain: **age verification without revealing sensitive user data**. Users input their age, which is encrypted client-side using the FHEVM SDK. The smart contract performs homomorphic operations (e.g., comparison `age >= 18`) directly on the encrypted data, ensuring no plaintext age is exposed on-chain or to the relayer. Only the boolean result (eligible or not) is decrypted and returned.
@@ -327,6 +329,7 @@ FHEVM 允许在加密数据上进行计算，而无需解密，使用同态加�
 ## 许可证
 
 MIT 许可证 – 查看 [LICENSE](LICENSE) 文件。
+
 
 
 
