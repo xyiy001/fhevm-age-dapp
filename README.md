@@ -1,4 +1,6 @@
 # FHEVM Age Verifier dApp
+<img width="860" height="254" alt="6acce2dc-e10c-4ef5-aad4-eeaa1acf87f6" src="https://github.com/user-attachments/assets/c384564c-0b0c-4e91-aa3d-cc1c2804edfd" />
+
 <img width="2560" height="1295" alt="image" src="https://github.com/user-attachments/assets/ac4f064f-4a44-41dd-b74d-d85bef3c361e" />
 
 ## Description
@@ -323,5 +325,6 @@ FHEVM 允许在加密数据上进行计算，而无需解密，使用同态加�
 ## 许可证
 
 MIT 许可证 – 查看 [LICENSE](LICENSE) 文件。
+
 
 
