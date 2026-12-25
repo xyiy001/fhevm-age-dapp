@@ -52,7 +52,7 @@ ebool isOldEnough = FHE.ge(age, MINIMUM_AGE);  // Encrypted comparison
 ### Clone and Install
 1. Clone the repository:
    ```
-   git clone https://github.com/xyy001/fhevm-age-dapp.git
+   git clone https://github.com/xyiy001/fhevm-age-dapp.git
    cd fhevm-age-dapp
    ```
 2. Install dependencies for contracts:
@@ -214,7 +214,7 @@ FHEVM Age Verifier 是一个隐私保护的去中心化应用 (dApp)，使用 Za
 ### 克隆和安装
 1. 克隆仓库：
    ```
-   git clone https://github.com/xyy001/fhevm-age-dapp.git
+   git clone https://github.com/xyiy001/fhevm-age-dapp.git
    cd fhevm-age-dapp
    ```
 2. 安装合约依赖：
